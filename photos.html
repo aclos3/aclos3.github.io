@@ -1,114 +1,110 @@
 <!DOCTYPE html>
-<html lang = "en">
-    <head>
-        <title>Andrew Clos Welcomes You!</title>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <script defer src="fontawesome-free-5.11.2-web\js\all.js"></script>
-        <script src="photo.js"></script>
-        <link rel="stylesheet" type="text/css" href="style.css">
-        
-    </head>
-    <body>
-        <div class ="cont">
-            <header class="navbr">
-                    <a href="index.html"><i class="fas fa-home"></i> Home</a>
-                    <a href="resume.html"><i class="far fa-file"></i> Resume</a>
-                    <a href="photos.html" class="active1"><i class="fas fa-camera"></i> Photography</a>
-                    <a href="capstone.html"><i class="fas fa-project-diagram"></i> Capstone Project</a>
-                    <a href="ux.html"><i class="fas fa-laptop-code"></i> UX Project</a>
-                    <a href="blog.html"><i class="fas fa-blog"></i> Blog</a>
-                    <!--Panoramas cycle through slowly in a ribbon bar style--> 
-                    <!--<div class="panoWrap">
-                            <div class="panoSlide">
-                                <div class="pano">
-                                    <a href = "images/panoFull/p1.jpg"><img src="images/pano/p1.jpg"/></a>
-                                    <a href = "images/panoFull/p2.jpg"><img src="images/pano/p2.jpg"/></a>
-                                    <a href = "images/panoFull/p4.jpg"><img src="images/pano/p4.jpg"/></a>
-                                    <a href = "images/panoFull/p5.jpg"><img src="images/pano/p5.jpg"/></a>
-                                    <a href = "images/panoFull/p6.jpg"><img src="images/pano/p6.jpg"/></a>
-                                    <a href = "images/panoFull/p7.jpg"><img src="images/pano/p7.jpg"/></a>
-                                    <a href = "images/panoFull/p8.jpg"><img src="images/pano/p8.jpg"/></a>
-                                    <a href = "images/panoFull/p9.jpg"><img src="images/pano/p9.jpg"/></a>
-                                    <a href = "images/panoFull/p10.jpg"><img src="images/pano/p10.jpg"/></a>
-                                    <a href = "images/panoFull/p11.jpg"><img src="images/pano/p11.jpg"/></a>
-                                </div>
-                            </div> 
-                        </div>  -->
-            
-            </header>    
-            <div class="bodyPage">
-                <p id="photoText">Some of my Favorite Shots</p>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Photography · Andrew Clos</title>
+  <meta name="description" content="Some of Andrew Clos's favorite photographs: wildlife, ships, glaciers, coastlines and panoramas.">
+  <meta name="theme-color" content="#0e6a87">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="fontawesome-free-5.11.2-web/js/all.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Andrew <span>Clos</span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span><span></span></button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="resume.html">Résumé</a>
+        <a href="photos.html" aria-current="page">Photography</a>
+        <a href="capstone.html">Capstone</a>
+        <a href="ux.html">UX Project</a>
+        <a href="blog.html">Blog</a>
+        <a href="grandma.html">Grandma</a>
+      </nav>
+    </div>
+  </header>
 
-                <a href = "images/g1.jpg"><img src="images/thumbs/g1.jpg" class="gridPhoto"></a>
-                <a href = "images/g2.jpg"><img src="images/thumbs/g2.jpg" class="gridPhoto"></a>
-                <a href = "images/g3.jpg"><img src="images/thumbs/g3.jpg" class="gridPhoto"></a>
+  <main id="main" class="container">
+    <div class="page-head">
+      <p class="eyebrow">Photography</p>
+      <h1>Some of my favorite shots</h1>
+      <p>Wildlife, ships, glaciers and coastlines from years at sea and on the road. Tap any photo to see it full size.</p>
+    </div>
 
-                <a href = "images/g4.jpg"><img src="images/thumbs/g4.jpg" class="gridPhoto"></a>
-                <a href = "images/g5.jpg"><img src="images/thumbs/g5.jpg" class="gridPhoto"></a>
-                <a href = "images/g6.jpg"><img src="images/thumbs/g6.jpg" class="gridPhoto"></a>
+    <div class="gallery" data-lightbox>
+      <a href="images/g1.jpg"><img src="images/thumbs/g1.jpg" alt="Sunset over the water with a small island on the horizon" width="800" height="533" loading="lazy"></a>
+      <a href="images/g2.jpg"><img src="images/thumbs/g2.jpg" alt="Wading bird foraging in shallow tidal water" width="800" height="533" loading="lazy"></a>
+      <a href="images/g3.jpg"><img src="images/thumbs/g3.jpg" alt="Close-up of a turkey vulture's head" width="800" height="533" loading="lazy"></a>
+      <a href="images/g4.jpg"><img src="images/thumbs/g4.jpg" alt="Anhinga perched among reeds" width="800" height="533" loading="lazy"></a>
+      <a href="images/g5.jpg"><img src="images/thumbs/g5.jpg" alt="Anhinga spreading its wings to dry" width="800" height="533" loading="lazy"></a>
+      <a href="images/g6.jpg"><img src="images/thumbs/g6.jpg" alt="Anhinga reaching up through the reeds" width="800" height="533" loading="lazy"></a>
+      <a href="images/g7.jpg"><img src="images/thumbs/g7.jpg" alt="Campfire on a grassy bluff at sunset" width="800" height="533" loading="lazy"></a>
+      <a href="images/g8.jpg"><img src="images/thumbs/g8.jpg" alt="Ships silhouetted against a harbor sunset" width="800" height="533" loading="lazy"></a>
+      <a href="images/g9.jpg"><img src="images/thumbs/g9.jpg" alt="Steller's jay perched on a branch" width="800" height="533" loading="lazy"></a>
+      <a href="images/g10.jpg"><img src="images/thumbs/g10.jpg" alt="NOAA survey ship in front of snow-capped mountains" width="800" height="533" loading="lazy"></a>
+      <a href="images/g11.jpg"><img src="images/thumbs/g11.jpg" alt="American flag flying off a ship's stern with a bridge in the distance" width="800" height="533" loading="lazy"></a>
+      <a href="images/g12.jpg"><img src="images/thumbs/g12.jpg" alt="Water splashing up against a boat's hull" width="800" height="533" loading="lazy"></a>
+      <a href="images/g13.jpg"><img src="images/thumbs/g13.jpg" alt="Tall ships docked along a city waterfront" width="800" height="533" loading="lazy"></a>
+      <a href="images/g14.jpg"><img src="images/thumbs/g14.jpg" alt="Schooner with red sails in a city harbor" width="800" height="533" loading="lazy"></a>
+      <a href="images/g15.jpg"><img src="images/thumbs/g15.jpg" alt="Tall ships firing their cannons in front of a city skyline" width="800" height="533" loading="lazy"></a>
+      <a href="images/g16.jpg"><img src="images/thumbs/g16.jpg" alt="A rocket's streak across the night sky" width="800" height="533" loading="lazy"></a>
+      <a href="images/g17.jpg"><img src="images/thumbs/g17.jpg" alt="A faint glow in the dark night sky" width="800" height="533" loading="lazy"></a>
+      <a href="images/g18.jpg"><img src="images/thumbs/g18.jpg" alt="A glowing rocket exhaust plume in the night sky" width="800" height="533" loading="lazy"></a>
+      <a href="images/g19.jpg"><img src="images/thumbs/g19.jpg" alt="Tidewater glacier meeting the sea" width="800" height="600" loading="lazy"></a>
+      <a href="images/g20.jpg"><img src="images/thumbs/g20.jpg" alt="Ice calving off the face of a tidewater glacier" width="800" height="600" loading="lazy"></a>
+      <a href="images/g21.jpg"><img src="images/thumbs/g21.jpg" alt="Splash as ice falls from a tidewater glacier" width="800" height="600" loading="lazy"></a>
+      <a href="images/g22.jpg"><img src="images/thumbs/g22.jpg" alt="Cormorant with a bright orange throat looking up" width="800" height="600" loading="lazy"></a>
+      <a href="images/g23.jpg"><img src="images/thumbs/g23.jpg" alt="Pink sunset over a quiet marina" width="800" height="600" loading="lazy"></a>
+      <a href="images/g24.jpg"><img src="images/thumbs/g24.jpg" alt="Fog rolling in over a coastal town" width="800" height="600" loading="lazy"></a>
+      <a href="images/g25.jpg"><img src="images/thumbs/g25.jpg" alt="Morning fog over a wide river" width="800" height="533" loading="lazy"></a>
+      <a href="images/g26.jpg"><img src="images/thumbs/g26.jpg" alt="A whale spouting at the surface" width="800" height="533" loading="lazy"></a>
+      <a href="images/g27.jpg"><img src="images/thumbs/g27.jpg" alt="Aerial view from an airplane window" width="800" height="533" loading="lazy"></a>
+      <a href="images/g28.jpg"><img src="images/thumbs/g28.jpg" alt="Purple gallinule walking across lily pads" width="800" height="533" loading="lazy"></a>
+      <a href="images/g30.jpg"><img src="images/thumbs/g30.jpg" alt="Bighorn sheep in a golden grassy field" width="800" height="533" loading="lazy"></a>
+      <a href="images/g29.jpg"><img src="images/thumbs/g29.jpg" alt="Prairie dogs standing alert in a field" width="800" height="533" loading="lazy"></a>
+      <a href="images/g31.jpg"><img src="images/thumbs/g31.jpg" alt="Niagara Falls with the city skyline beyond" width="800" height="533" loading="lazy"></a>
+      <a href="images/g32.jpg"><img src="images/thumbs/g32.jpg" alt="Eroded rock formations in the Badlands" width="800" height="533" loading="lazy"></a>
+      <a href="images/g33.jpg"><img src="images/thumbs/g33.jpg" alt="Mount Rushmore" width="800" height="533" loading="lazy"></a>
+    </div>
 
-                <a href = "images/g7.jpg"><img src="images/thumbs/g7.jpg" class="gridPhoto"></a>
-                <a href = "images/g8.jpg"><img src="images/thumbs/g8.jpg" class="gridPhoto"></a>
-                <a href = "images/g9.jpg"><img src="images/thumbs/g9.jpg" class="gridPhoto"></a>
+    <h2 style="margin-top:56px">Panoramas</h2>
+    <div class="panos" data-lightbox>
+      <a href="images/panoFull/p2.jpg"><img src="images/pano/p2.jpg" alt="Panorama of a city skyline in the haze" loading="lazy"></a>
+      <a href="images/panoFull/p5.jpg"><img src="images/pano/p5.jpg" alt="Panorama of a baseball stadium" loading="lazy"></a>
+      <a href="images/panoFull/p6.jpg"><img src="images/pano/p6.jpg" alt="Panorama of a snowy mountain ridge" loading="lazy"></a>
+      <a href="images/panoFull/p7.jpg"><img src="images/pano/p7.jpg" alt="Panorama of a glacial fjord from a ship's deck" loading="lazy"></a>
+      <a href="images/panoFull/p8.jpg"><img src="images/pano/p8.jpg" alt="Panorama of a harbor with a city skyline across the water" loading="lazy"></a>
+      <a href="images/panoFull/p9.jpg"><img src="images/pano/p9.jpg" alt="Panorama of a city skyline over a park" loading="lazy"></a>
+      <a href="images/panoFull/p1.jpg"><img src="images/pano/p1.jpg" alt="Panorama of a city along a river" loading="lazy"></a>
+      <a href="images/panoFull/p10.jpg"><img src="images/pano/p10.jpg" alt="Panorama of a lakeshore under a wide sky" loading="lazy"></a>
+      <a href="images/panoFull/p11.jpg"><img src="images/pano/p11.jpg" alt="Wide panorama of a hillside landscape" loading="lazy"></a>
+      <a href="images/panoFull/p4.jpg"><img src="images/pano/p4.jpg" alt="Panorama of a boat's wake with a bridge in the distance" loading="lazy"></a>
+    </div>
+  </main>
 
-                <a href = "images/g10.jpg"><img src="images/thumbs/g10.jpg" class="gridPhoto"></a>
-                <a href = "images/g11.jpg"><img src="images/thumbs/g11.jpg" class="gridPhoto"></a>
-                <a href = "images/g12.jpg"><img src="images/thumbs/g12.jpg" class="gridPhoto"></a>
-
-                <a href = "images/g13.jpg"><img src="images/thumbs/g13.jpg" class="gridPhoto"></a>
-                <a href = "images/g14.jpg"><img src="images/thumbs/g14.jpg" class="gridPhoto"></a>
-                <a href = "images/g15.jpg"><img src="images/thumbs/g15.jpg" class="gridPhoto"></a>
-
-                <a href = "images/g16.jpg"><img src="images/thumbs/g16.jpg" class="gridPhoto"></a>
-                <a href = "images/g17.jpg"><img src="images/thumbs/g17.jpg" class="gridPhoto"></a>
-                <a href = "images/g18.jpg"><img src="images/thumbs/g18.jpg" class="gridPhoto"></a>
-
-                <a href = "images/g19.jpg"><img src="images/thumbs/g19.jpg" class="gridPhoto"></a>
-                <a href = "images/g20.jpg"><img src="images/thumbs/g20.jpg" class="gridPhoto"></a>
-                <a href = "images/g21.jpg"><img src="images/thumbs/g21.jpg" class="gridPhoto"></a>
-                
-                <a href = "images/g22.jpg"><img src="images/thumbs/g22.jpg" class="gridPhoto"></a>
-                <a href = "images/g23.jpg"><img src="images/thumbs/g23.jpg" class="gridPhoto"></a>
-                <a href = "images/g24.jpg"><img src="images/thumbs/g24.jpg" class="gridPhoto"></a>
-
-                <a href = "images/g25.jpg"><img src="images/thumbs/g25.jpg" class="gridPhoto"></a>
-                <a href = "images/g26.jpg"><img src="images/thumbs/g26.jpg" class="gridPhoto"></a>
-                <a href = "images/g27.jpg"><img src="images/thumbs/g27.jpg" class="gridPhoto"></a>
-                
-                <a href = "images/g28.jpg"><img src="images/thumbs/g28.jpg" class="gridPhoto"></a>
-                <a href = "images/g30.jpg"><img src="images/thumbs/g30.jpg" class="gridPhoto"></a>
-                <a href = "images/g29.jpg"><img src="images/thumbs/g29.jpg" class="gridPhoto"></a>
-
-                <a href = "images/g31.jpg"><img src="images/thumbs/g31.jpg" class="gridPhoto"></a>
-                <a href = "images/g32.jpg"><img src="images/thumbs/g32.jpg" class="gridPhoto"></a>
-                <a href = "images/g33.jpg"><img src="images/thumbs/g33.jpg" class="gridPhoto"></a>
-
-                <!-- Panoramas-->
-                <a href = "images/panoFull/p2.jpg"><img src="images/pano/p2.jpg" class="panoPhoto"/></a>
-                <a href = "images/panoFull/p5.jpg"><img src="images/pano/p5.jpg" class="panoPhoto"/></a>
-                <a href = "images/panoFull/p6.jpg"><img src="images/pano/p6.jpg" class="panoPhoto"/></a>
-                <a href = "images/panoFull/p7.jpg"><img src="images/pano/p7.jpg" class="panoPhoto"/></a>
-                <a href = "images/panoFull/p8.jpg"><img src="images/pano/p8.jpg" class="panoPhoto"/></a>
-                <a href = "images/panoFull/p9.jpg"><img src="images/pano/p9.jpg" class="panoPhoto"/></a>
-                <a href = "images/panoFull/p1.jpg"><img src="images/pano/p1.jpg" class="panoPhoto"/></a>
-                <a href = "images/panoFull/p10.jpg"><img src="images/pano/p10.jpg" class="panoPhoto"/></a>
-                <a href = "images/panoFull/p11.jpg"><img src="images/pano/p11.jpg" class="panoPhoto"/></a>
-                <a href = "images/panoFull/p4.jpg"><img src="images/pano/p4.jpg" class="panoPhoto"/></a>
-
-            </div>
-            <div class="push"></div>
-        </div>
-        
-        <footer class="footer">
-            <div class = "credit">Background Photo by Anchor Lee on Unsplash</div>
-            <span>Contact Me:</span><br>
-            <a href="mailto: aclos3@gmail.com?Subject=I%20Saw%20Your%20Website" class="clink" id="firstContact"><i class="fas fa-envelope-square"></i>  Email</a>
-            <a href="https://www.linkedin.com/in/andrewclos" class="clink"><i class="fab fa-linkedin"></i>  LinkedIn</a>
-            <a href="https://www.facebook.com/andrew.clos.9" class="clink"><i class="fab fa-facebook-square"></i>  Facebook</a>
-            <a href="https://www.instagram.com/aclos3/" class="clink"><i class="fab fa-instagram"></i>  Instagram</a>
-            <a href="https://github.com/aclos3/" class="clink"><i class="fab fa-github"></i>  GitHub</a>
-        </footer>
-    </body>
-    
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Andrew Clos</strong>
+        <p>Let's connect.</p>
+      </div>
+      <ul class="social">
+        <li><a href="mailto:aclos3@gmail.com?subject=I%20saw%20your%20website"><i class="fas fa-envelope"></i> Email</a></li>
+        <li><a href="https://www.linkedin.com/in/andrewclos"><i class="fab fa-linkedin"></i> LinkedIn</a></li>
+        <li><a href="https://github.com/aclos3/"><i class="fab fa-github"></i> GitHub</a></li>
+        <li><a href="https://www.instagram.com/aclos3/"><i class="fab fa-instagram"></i> Instagram</a></li>
+        <li><a href="https://www.facebook.com/andrew.clos.9"><i class="fab fa-facebook"></i> Facebook</a></li>
+      </ul>
+    </div>
+    <div class="container footer-bottom">© <span data-year>2026</span> Andrew Clos</div>
+  </footer>
+</body>
 </html>

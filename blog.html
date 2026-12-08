@@ -1,82 +1,85 @@
 <!DOCTYPE html>
-<html lang = "en">
-    <head>
-        <title>Andrew Clos Welcomes You!</title>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-     
-        <script defer src="fontawesome-free-5.11.2-web\js\all.js"></script>
-        <link rel="stylesheet" type="text/css" href="style.css">
-      <!--  <link rel = "stylesheet" href ="http://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" crossorigin="anonymous"> -->
-    </head>
-    <body>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog · Andrew Clos</title>
+  <meta name="description" content="Andrew Clos: from Alaskan waters and NOAA seafloor mapping to computer science.">
+  <meta name="theme-color" content="#0e6a87">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="fontawesome-free-5.11.2-web/js/all.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Andrew <span>Clos</span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span><span></span></button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="resume.html">Résumé</a>
+        <a href="photos.html">Photography</a>
+        <a href="capstone.html">Capstone</a>
+        <a href="ux.html">UX Project</a>
+        <a href="blog.html" aria-current="page">Blog</a>
+        <a href="grandma.html">Grandma</a>
+      </nav>
+    </div>
+  </header>
 
-        <div class ="cont">
-            <header class="navbr">
-                    <a href="index.html"><i class="fas fa-home"></i> Home</a>
-                    <a href="resume.html" ><i class="far fa-file"></i> Resume</a>
-                    <a href="photos.html"><i class="fas fa-camera"></i> Photography</a>
-                    <a href="capstone.html"><i class="fas fa-project-diagram"></i> Capstone Project</a>
-                    <a href="ux.html"><i class="fas fa-laptop-code"></i> UX Project</a>
-                    <a href="blog.html" class="active1"><i class="fas fa-blog"></i> Blog</a>
-            </header>
+  <main id="main" class="container">
+    <div class="page-head">
+      <p class="eyebrow">Blog</p>
+      <h1>Allow me to introduce myself</h1>
+    </div>
 
-            <h2 id="blogTitle">Andrew's Blog</h2>
-<p id="blogTagline">Allow me to Introduce Myself</p>
-
-<div class="row">
-  <div class="column">
-    <h2 class="postTitle">Ready for the Next Phase</h2>
-    <p class="postText">Traversing the waterways of our continent, mapping the seafloor to promote safe navigation, and developing leadership and interpersonal
-      skills was meaningful for me, but I am eagerly looking ahead to persuing the field of Computer Science with equal passion.  I am particularly
-      interested in A.I., vessels collecting data autonomously at sea (or on land), imbeded systems, GNSS(GPS) and inertial positioning systems and 
-      a myraid of programming languages.    </p>
-    <img class="blogPhoto" src="images/blog/seattleBack.jpg">
-  </div>
-  <div class="column">
-    <h2 class="postTitle">Life at Sea, Multibeam Echosounders, Hydrographic Surveys, Scientific Survey, Seafloor Mapping!</h2>
-    <p class="postText">I graduated from the University of Washington in 2008 with a BS in Chemical Oceanography.  This led to a my first career with the National Oceanic and
-      Atmospheric Administration (NOAA) where I worked as a contractor and then served as a NOAA Corps Officer (Lieutenant, O-3) until early 2019.
-      In addition to deck watch officer duties (navigating ships, managing personnel), I specialized in the making nautical charts.
-      Utilizing multibeam echosounders and sophisticated positioning systems, we could create high resolution bathymetric plots of the
-      sea floor. </p>
-      <img class="blogPhoto" src="images/blog/inAction.jpg">
-  </div>
-  <div class="column">
-    <h2 class="postTitle">Alaskan Immersion, Boy Scouts and an Aquarium Hobby Lead to Oceanographic Research</h2>
-    
-    <p class="postText">From an early age I was fascinated with aquariums, fish and the ocean.  I spent my eight grade summer in the waters of British Columbia
-       and Alaska learning, exploring and gaining a deep appreciation for the rugged, natural world. This would prove formative and lead me to 
-      persue this passion academically and then professionally.</p><br><br>
-      <img class="blogPhoto" src="images/blog/IMG_2948.jpg">
-  </div>
-</div>
-<!--<div class="row">
-  <div class="column" >
-    <h2>4</h2>
-    <p>Some text..</p>
-  </div>
-  <div class="column" >
-    <h2>5</h2>
-    <img class="blogPhoto" src="images/blog/inAction.jpg">
-    <p>Some text..</p>
-  </div>
-  <div class="column" >
-    <h2>6</h2>
-    <p>   </p>
-  </div>
-</div> -->
-            <div class="push"></div>
+    <div class="grid grid-3">
+      <article class="card post">
+        <img src="images/blog/seattleBack.jpg" alt="Andrew in NOAA uniform with the Seattle skyline behind him" loading="lazy">
+        <div class="card-body">
+          <h3>Ready for the next phase</h3>
+          <p>Traversing the waterways of our continent, mapping the seafloor to promote safe navigation, and developing leadership and interpersonal skills was meaningful for me — but I am eagerly looking ahead to pursuing computer science with equal passion. I am particularly interested in A.I., vessels collecting data autonomously at sea (or on land), embedded systems, GNSS (GPS) and inertial positioning systems, and a myriad of programming languages.</p>
         </div>
-        
-        <footer class="footer"> 
-            <div class = "credit">Background Photo by Anchor Lee on Unsplash</div>       
-            <span>Contact Me:</span><br>
-            <a href="mailto: aclos3@gmail.com?Subject=I%20Saw%20Your%20Website" class="clink" id="firstContact"><i class="fas fa-envelope-square"></i>  Email</a>
-            <a href="https://www.linkedin.com/in/andrewclos" class="clink"><i class="fab fa-linkedin"></i>  LinkedIn</a>
-            <a href="https://www.facebook.com/andrew.clos.9" class="clink"><i class="fab fa-facebook-square"></i>  Facebook</a>
-            <a href="https://www.instagram.com/aclos3/" class="clink"><i class="fab fa-instagram"></i>  Instagram</a>
-            <a href="https://github.com/aclos3/" class="clink"><i class="fab fa-github"></i>  GitHub</a>
-        </footer>        
-    </body>
+      </article>
+
+      <article class="card post">
+        <img src="images/blog/inAction.jpg" alt="Survey crew at work on the bridge of a NOAA ship" loading="lazy">
+        <div class="card-body">
+          <h3>Life at sea: multibeam echosounders, hydrographic surveys and seafloor mapping</h3>
+          <p>I graduated from the University of Washington in 2008 with a BS in Chemical Oceanography. That led to my first career with the National Oceanic and Atmospheric Administration (NOAA), where I worked as a contractor and then served as a NOAA Corps Officer (Lieutenant, O-3) until early 2019. Alongside deck watch officer duties — navigating ships and managing personnel — I specialized in making nautical charts. Using multibeam echosounders and sophisticated positioning systems, we created high-resolution bathymetric maps of the seafloor.</p>
+        </div>
+      </article>
+
+      <article class="card post">
+        <img src="images/blog/IMG_2948.jpg" alt="Coral and anemones in a reef aquarium" loading="lazy">
+        <div class="card-body">
+          <h3>Alaskan immersion, Boy Scouts and an aquarium hobby lead to oceanographic research</h3>
+          <p>From an early age I was fascinated with aquariums, fish and the ocean. I spent the summer after eighth grade in the waters of British Columbia and Alaska — learning, exploring, and gaining a deep appreciation for the rugged natural world. That summer proved formative, and led me to pursue this passion academically and then professionally.</p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Andrew Clos</strong>
+        <p>Let's connect.</p>
+      </div>
+      <ul class="social">
+        <li><a href="mailto:aclos3@gmail.com?subject=I%20saw%20your%20website"><i class="fas fa-envelope"></i> Email</a></li>
+        <li><a href="https://www.linkedin.com/in/andrewclos"><i class="fab fa-linkedin"></i> LinkedIn</a></li>
+        <li><a href="https://github.com/aclos3/"><i class="fab fa-github"></i> GitHub</a></li>
+        <li><a href="https://www.instagram.com/aclos3/"><i class="fab fa-instagram"></i> Instagram</a></li>
+        <li><a href="https://www.facebook.com/andrew.clos.9"><i class="fab fa-facebook"></i> Facebook</a></li>
+      </ul>
+    </div>
+    <div class="container footer-bottom">© <span data-year>2026</span> Andrew Clos</div>
+  </footer>
+</body>
 </html>

@@ -1,97 +1,149 @@
 <!DOCTYPE html>
-<html lang = "en">
-    <head>
-        <title>Andrew Clos Welcomes You!</title>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <script defer src="fontawesome-free-5.11.2-web\js\all.js"></script>
-        <link rel="stylesheet" type="text/css" href="style.css">
-    </head>
-    <body>
-        <div class ="cont">
-            <header class="navbr">
-                    <a href="index.html" class="active1"><i class="fas fa-home"></i> Home</a>
-                    <a href="resume.html"><i class="far fa-file"></i> Resume</a>
-                    <a href="photos.html"><i class="fas fa-camera"></i> Photography</a>
-                    <a href="capstone.html"><i class="fas fa-project-diagram"></i> Capstone Project</a>
-                    <a href="ux.html"><i class="fas fa-laptop-code"></i> UX Project</a>
-                    <a href="blog.html"><i class="fas fa-blog"></i> Blog</a>
-            </header>
-                
-            <div class="bodyPage">
-                <div class="introText">
-                    <br><br><span id="hello">Hello, I am</span><br>
-                    <span id="myName"><strong>Andrew Clos</strong></span><br><br>
-                    <span id="myTag">An Oregon State University Computer Science Engineering Student: Excited to Dive in to the Tech Industry!</span>
-                </div>
-            
-                <div class = "wx">
-                    <!--FORM TO SUBMIT USER DATA-->
-                    <form>
-                        <h4 id="rcvd">Current Weather In.....</h3>
-                            <span>We get a lot of interesting weather on the Oregon Coast, feel free to check your location, too.</span>
-                        <fieldset>
-                            <legend id="legend"></legend>
-                            Current Temperature (F): 
-                            <span id="currTemp"></span><br>
-                            Daily High Temp (F): 
-                            <span id="highTemp"></span><br>
-                            Daily Low Temp (F): 
-                            <span id="lowTemp"></span><br>
-                            Humidity (%): 
-                            <span id="humid"></span><br>
-                            Wind Speed (mph): 
-                            <span id="wind"></span><br>
-                            Rain last hour (in): 
-                            <span id="rainHr"></span><br>
-                            Rain last 3 hours (in): 
-                            <span id="rain3"></span><br>
-                            Sunrise (local time): 
-                            <span id="sunrise"></span><br>
-                            Sunset (local time): 
-                            <span id="sunset"></span><br>
-                            Try Your Zipcode: <input name="city" type="text" id="zipCity" size="2">
-                            <input name="submit" type="submit" id="sub"><br>
-                            <div>Uses: OpenWeatherMap API</div>
-                        </fieldset>
-                    </form>
-                </div>
-                <div id="cs290">
-                    <h4></h4>
-                    <!--<ul>
-                        <li>Pictures: Homepage (here), Photography</li>
-                        <li>Three subpages: Resume, Photography, Hobbies</li>
-                        <li>Picture Carousel: Homepage, Photography (Upper Right)</li>
-                        <li>Scroll Box: Hobbies</li>
-                        <li>Submit: Homepage (weather zipcode), Hobbies (POST request)</li>
-                        <li>Unordered HTML (this list)</li>
-                        <li>Download files: Resume</li>
-                        <li>Link to outside pages: All pages (bottom bar contact methods)</li>
-                        <li>Other Features: Media calls to reorganize based on screen width</li>
-                        <li>HTML/CSS/Javascript: All pages use HTML styled by pure CSS, the weather, photo carousels and scroll box text entry use Javascript</li>
-                        <li>Note: The Blog page is under development and not intended to fulfill any of the CS29 project requirements.</li>
-                    </ul> -->
-                </div>
-                <!--Three portraits rotate throught a slideshow.  Uses javascrip "photos.js"-->
-                <div id="photoCar">
-                    <img name="move" alt="Portrait Photo" id="actualPic">  
-                </div> 
-                
-            </div>
-            <div class="push"></div>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Andrew Clos</title>
+  <meta name="description" content="Andrew Clos — oceanographer, former NOAA Corps officer and Oregon State University computer science engineer. Résumé, projects and photography.">
+  <meta property="og:title" content="Andrew Clos">
+  <meta property="og:description" content="Oceanographer, former NOAA Corps officer and computer science engineer. Résumé, projects and photography.">
+  <meta property="og:image" content="https://andrewclos.com/images/4.jpg">
+  <meta property="og:url" content="https://andrewclos.com/">
+  <meta name="theme-color" content="#0e6a87">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="fontawesome-free-5.11.2-web/js/all.js"></script>
+  <script defer src="site.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Andrew <span>Clos</span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span><span></span></button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="resume.html">Résumé</a>
+        <a href="photos.html">Photography</a>
+        <a href="capstone.html">Capstone</a>
+        <a href="ux.html">UX Project</a>
+        <a href="blog.html">Blog</a>
+        <a href="grandma.html">Grandma</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="container hero">
+      <div>
+        <p class="eyebrow">Hello, I'm</p>
+        <h1>Andrew Clos</h1>
+        <p class="lead">Oceanographer, former NOAA Corps officer, and Oregon State University Computer Science Engineering student — excited to dive in to the tech industry.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="resume.html"><i class="far fa-file-alt"></i> View my résumé</a>
+          <a class="btn btn-ghost" href="photos.html"><i class="fas fa-camera"></i> Photography</a>
+          <a class="btn btn-ghost" href="https://github.com/aclos3/"><i class="fab fa-github"></i> GitHub</a>
         </div>
-        
-        <footer class="footer">
-            <div class = "credit">Background Photo by Anchor Lee on Unsplash</div>
-            <span>Contact Me:</span><br>
-            <a href="mailto: aclos3@gmail.com?Subject=I%20Saw%20Your%20Website" class="clink" id="firstContact"><i class="fas fa-envelope-square"></i>  Email</a>
-            <a href="https://www.linkedin.com/in/andrewclos" class="clink"><i class="fab fa-linkedin"></i>  LinkedIn</a>
-            <a href="https://www.facebook.com/andrew.clos.9" class="clink"><i class="fab fa-facebook-square"></i>  Facebook</a>
-            <a href="https://www.instagram.com/aclos3/" class="clink"><i class="fab fa-instagram"></i>  Instagram</a>
-            <a href="https://github.com/aclos3/" class="clink"><i class="fab fa-github"></i>  GitHub</a>
-        </footer>
-        <script src="script.js"></script>
-        <script src="photo.js"></script>
-    </body>
-    
+      </div>
+      <div class="hero-photo">
+        <img src="images/4.jpg" alt="Portrait of Andrew Clos" width="926" height="617">
+      </div>
+    </section>
+
+    <section class="container section-tight">
+      <h2>Explore</h2>
+      <div class="grid grid-3 explore">
+        <a class="card" href="capstone.html">
+          <img src="https://i.ytimg.com/vi/FFayuxvo0cw/hqdefault.jpg" alt="Screenshot from a capstone project video update" loading="lazy">
+          <div class="card-body">
+            <h3>Oregon Gardening App</h3>
+            <p>My capstone project: a mobile app giving Oregon gardeners frost dates from NOAA climate data.</p>
+            <span class="go">See the project →</span>
+          </div>
+        </a>
+        <a class="card" href="ux.html">
+          <img src="images/ux-foodflash.jpg" alt="FoodFlash app prototype login screen" loading="lazy">
+          <div class="card-body">
+            <h3>FoodFlash UX Prototype</h3>
+            <p>A clickable food-delivery app prototype from a usability design team project.</p>
+            <span class="go">Try the prototype →</span>
+          </div>
+        </a>
+        <a class="card" href="photos.html">
+          <img src="images/thumbs/g10.jpg" alt="NOAA survey ship in front of snow-capped mountains" loading="lazy">
+          <div class="card-body">
+            <h3>Photography</h3>
+            <p>Wildlife, ships, glaciers and coastlines — some of my favorite shots from years at sea and on the road.</p>
+            <span class="go">View the gallery →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="container section">
+      <div class="about">
+        <div>
+          <p class="eyebrow">About me</p>
+          <h2>From seafloor mapping to software</h2>
+          <p>I graduated from the University of Washington with a BS in Chemical Oceanography, which led to my first career with the National Oceanic and Atmospheric Administration — first as a contractor, then as a NOAA Corps Officer (Lieutenant, O-3). I navigated ships, led crews, and specialized in making nautical charts with multibeam echosounders and precise positioning systems.</p>
+          <p>Now I bring the same passion to computer science, with particular interest in AI, autonomous data collection at sea and on land, embedded systems, and GNSS and inertial positioning.</p>
+          <a class="btn btn-ghost" href="blog.html">Read more on my blog →</a>
+        </div>
+        <div class="about-photos">
+          <img src="images/1.jpg" alt="Andrew hiking by a lighthouse on the Oregon Coast" loading="lazy">
+          <img src="images/2.jpg" alt="Andrew on a grassy headland above an Oregon beach" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="container section-tight">
+      <div class="card weather" aria-live="polite">
+        <div class="weather-head">
+          <div>
+            <p class="eyebrow">Current weather in <span id="wx-place">Newport</span></p>
+            <p class="muted" style="margin:0">We get a lot of interesting weather on the Oregon Coast — feel free to check your location, too.</p>
+          </div>
+        </div>
+        <p class="weather-now"><span id="wx-temp">–</span> <small class="muted" id="wx-desc" style="font-size:1rem;font-weight:500;letter-spacing:0"></small></p>
+        <dl class="weather-stats">
+          <div><dt>High</dt><dd id="wx-high">–</dd></div>
+          <div><dt>Low</dt><dd id="wx-low">–</dd></div>
+          <div><dt>Humidity</dt><dd id="wx-humid">–</dd></div>
+          <div><dt>Wind</dt><dd id="wx-wind">–</dd></div>
+          <div><dt>Rain</dt><dd id="wx-rain">–</dd></div>
+          <div><dt>Sunrise</dt><dd id="wx-sunrise">–</dd></div>
+          <div><dt>Sunset</dt><dd id="wx-sunset">–</dd></div>
+        </dl>
+        <form id="wx-form">
+          <label for="wx-zip">Try your zip code</label>
+          <input id="wx-zip" inputmode="numeric" maxlength="5" placeholder="e.g. 97365" autocomplete="postal-code">
+          <button class="btn btn-primary" type="submit">Check</button>
+        </form>
+        <p id="wx-error" class="error" hidden></p>
+        <p class="note">Weather data from OpenWeatherMap.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Andrew Clos</strong>
+        <p>Let's connect.</p>
+      </div>
+      <ul class="social">
+        <li><a href="mailto:aclos3@gmail.com?subject=I%20saw%20your%20website"><i class="fas fa-envelope"></i> Email</a></li>
+        <li><a href="https://www.linkedin.com/in/andrewclos"><i class="fab fa-linkedin"></i> LinkedIn</a></li>
+        <li><a href="https://github.com/aclos3/"><i class="fab fa-github"></i> GitHub</a></li>
+        <li><a href="https://www.instagram.com/aclos3/"><i class="fab fa-instagram"></i> Instagram</a></li>
+        <li><a href="https://www.facebook.com/andrew.clos.9"><i class="fab fa-facebook"></i> Facebook</a></li>
+      </ul>
+    </div>
+    <div class="container footer-bottom">© <span data-year>2026</span> Andrew Clos</div>
+  </footer>
+</body>
 </html>

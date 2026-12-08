@@ -1,112 +1,141 @@
 <!DOCTYPE html>
-<html lang = "en">
-    <head>
-        <title>Andrew Clos Welcomes You!</title>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <script defer src="fontawesome-free-5.11.2-web\js\all.js"></script>
-        <link rel="stylesheet" type="text/css" href="style.css">
-    </head>
-    <body>
-        <div class="cont">
-            <header class="navbr">
-                    <a href="index.html"><i class="fas fa-home"></i> Home</a>
-                    <a href="resume.html"><i class="far fa-file"></i> Resume</a>
-                    <a href="photos.html"><i class="fas fa-camera"></i> Photography</a>
-                    <a href="capstone.html"><i class="fas fa-project-diagram"></i> Capstone Project</a>
-                    <a href="ux.html"><i class="fas fa-laptop-code"></i> UX Project</a>
-                    <a href="blog.html"><i class="fas fa-blog"></i> Blog</a>
-            </header>
-            
-            <h2 id="blogTitle">Andrew's Capstone Project</h2>
-            <p id="blogTagline">The Oregon Gardening Application</p>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Capstone: Oregon Gardening App · Andrew Clos</title>
+  <meta name="description" content="Andrew Clos's Oregon State University capstone: a mobile app giving Oregon gardeners frost dates from NOAA climate data, with weekly video updates.">
+  <meta name="theme-color" content="#0e6a87">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="fontawesome-free-5.11.2-web/js/all.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Andrew <span>Clos</span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span><span></span></button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="resume.html">Résumé</a>
+        <a href="photos.html">Photography</a>
+        <a href="capstone.html" aria-current="page">Capstone</a>
+        <a href="ux.html">UX Project</a>
+        <a href="blog.html">Blog</a>
+        <a href="grandma.html">Grandma</a>
+      </nav>
+    </div>
+  </header>
 
-        <div>
-            <p>
-                <h2 class="postText"> The Oregon Gardening application will be created by a three member team to benfit Oregon State University's Department of Horticulture. Our team is in the process
-                          of will be creating a mobile application for iOS and Android that will allow users to access frost date information for any location in Oregon, based on NOAA’s 
-                          most recent climate data. We will be using the Ionic Framework, which enables mobile app development using common web technologies. We are excited to work with out 
-                          client to produce an application that will be beneficial to farmers and gardening enthusiasts in Oregon and potentially beyond. </h2>
-            </p>
-            <h2 class="postText">Weekly progress update videos will be posted in the section below.</h2>
+  <main id="main" class="container">
+    <div class="page-head">
+      <p class="eyebrow">Oregon State University · Capstone project</p>
+      <h1>The Oregon Gardening App</h1>
+      <p>The Oregon Gardening application was created by a three-member team for Oregon State University's Department of Horticulture: a mobile app for iOS and Android that lets users look up frost dates for any location in Oregon, based on NOAA's most recent climate data. We built it with the Ionic Framework, which enables mobile app development using common web technologies, to benefit farmers and gardening enthusiasts in Oregon and potentially beyond.</p>
+      <p>I posted a video update each week of the project — they're below.</p>
+    </div>
+
+    <h2 style="margin-top:24px">Weekly video updates</h2>
+    <div class="grid grid-2">
+      <article class="card">
+        <div class="video"><iframe src="https://www.youtube.com/embed/DMF5amj3QMk" title="Video update, week 4" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+        <div class="card-body">
+          <span class="tag">Week 4</span>
+          <h3>Getting set up</h3>
+          <p class="muted">What I accomplished during week 3:</p>
+          <ul>
+            <li>Continued self-education on React, the Ionic Framework, JavaScript/TypeScript, asynchronous functions and more.</li>
+            <li>Set up a GitHub repository for our group project and shared it with the team.</li>
+            <li>Wrote code that uses a geolocation plugin to get the device's location and display it.</li>
+            <li>Wrote code that makes our React app call NOAA's climate database, then formats and displays the result.</li>
+            <li>Helped a teammate get the Ionic Framework and React development environment running.</li>
+          </ul>
         </div>
-<div class="row">
-  <div class="column">
-    <h2 class="postTitle">Video Update -- Week 4</h2>
-    <p class="postText"><h4>In my first video update, I touch on what I accomplished during week 3:</h1> 
-        <br>-Continued self education on React, Ionic Framework, Javascript/Typescript, asynchronous functions and more.
-        <br>-Established a GitHub repository for our group project and shared with team members.
-        <br>-Wrote code that utilizes a Geolocation plugin to get the device's location and display it to the screen.
-        <br>-Wrote code that makes our React application perform an API call to NOAA's climate database, modify/format it and display it to the screen.
-        <br>-Assisted a team member in getting the Ionic Framework and React Development Environment up and running.
-    </p>
-    <iframe class="blogPhoto" width="700" height ="420"
-        src="https://youtube.com/embed/DMF5amj3QMk" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
-    </iframe>
-  </div>
-  <div class="column">
-    <h2 class="postTitle">Video Update -- Week 5</h2>
-    <p class="postText"><h4>In this week's video update, I touch on what I accomplished during week 4:</h1> 
-        <br>-A meeting has been established with our client and Communications department of Oregon State University to discuss officially hosting the application publically on the App Store and Google Play.
-        <br>-User entered Zip Codes are converted to Latitude and Longitude using the OpenDataSoft API.
-        <br>-User entered City, State is converted to Latitude Longitude using the OpenDataSoft API.
-        <br>-User text entry is validated.
-    </p>
-    <iframe class="blogPhoto" width="700" height ="456"
-        src="https://youtube.com/embed/Xws0_Iisk7g" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
-    </iframe>
-  </div>
-  <div class="column">
-    <h2 class="postTitle">Video Update -- Week 7</h2>
-    <p class="postText"><h4>In this week's video update, I touch on what I accomplished during week 6:</h1> 
-        <br>-Our meeting with the OSU Botany and Communications department personnel was successful and we're on our way to having the app listed on the University catalog.
-        <br>-I implemented the switch to JSON files from NOAA API calls -- performance is much improved.
-        <br>-Error handling messages have been updated.
-        <br>-Extra data is now availale to the user for station elevation and distance.
-    </p>
-    <iframe class="blogPhoto" width="700" height ="473"
-        src="https://youtube.com/embed/ySTT77eQYI0" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
-    </iframe>
-  </div>
-</div>
-<div class="row">
-  <div class="column">
-    <h2 class="postTitle">Video Update -- Week 8</h2>
-    <p class="postText"><h4>In this week's video update, I touch on what I accomplished during week 7:</h1> 
-        <br>-Data display issues.
-        <br>-Drop down menu addition for selection of different data sets
-        <br>-Debugging our API call
-        <br>-Creation of a Python script to automate the download and parsing of raw data
-    </p>
-    <iframe class="blogPhoto" width="700" height ="455"
-        src="https://youtube.com/embed/unYoEXBrxck" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
-    </iframe>
-  </div>
-  
-  <div class="column">
-    <h2 class="postTitle">Video Update -- Week 9</h2>
-    <p class="postText"><h4>In this week's video update, I touch on what I accomplished during week 8:</h1> 
-        <br>-Code cleanup: commenting, indentation, etc.
-        <br>-Refactored code to move zip code API call to the proper location.
-        <br>-Switched to using the 30% frost probability instead of 90% at the request of the client
-        <br>-Fixed a bug in the Python script that was causing frost data to be lost.
-        <br>-Switched to a free elevation API that does not require a token
-    </p>
-    <iframe class="blogPhoto" width="700" height ="418"
-        src="https://youtube.com/embed/FFayuxvo0cw" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
-    </iframe>
-</div> 
-</div>
-        <footer class="footer"> 
-            <div class = "credit">Background Photo by Anchor Lee on Unsplash</div>       
-            <span>Contact Me:</span><br>
-            <a href="mailto: aclos3@gmail.com?Subject=I%20Saw%20Your%20Website" class="clink" id="firstContact"><i class="fas fa-envelope-square"></i>  Email</a>
-            <a href="https://www.linkedin.com/in/andrewclos" class="clink"><i class="fab fa-linkedin"></i>  LinkedIn</a>
-            <a href="https://www.facebook.com/andrew.clos.9" class="clink"><i class="fab fa-facebook-square"></i>  Facebook</a>
-            <a href="https://www.instagram.com/aclos3/" class="clink"><i class="fab fa-instagram"></i>  Instagram</a>
-            <a href="https://github.com/aclos3/" class="clink"><i class="fab fa-github"></i>  GitHub</a>
-        </footer>
-        <script src="entryScript.js"></script>
-    </body>
-    
+      </article>
+
+      <article class="card">
+        <div class="video"><iframe src="https://www.youtube.com/embed/Xws0_Iisk7g" title="Video update, week 5" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+        <div class="card-body">
+          <span class="tag">Week 5</span>
+          <h3>Locations and validation</h3>
+          <p class="muted">What I accomplished during week 4:</p>
+          <ul>
+            <li>Set up a meeting with our client and OSU's Communications department about publishing the app on the App Store and Google Play.</li>
+            <li>Zip codes entered by the user are converted to latitude and longitude with the OpenDataSoft API.</li>
+            <li>City and state entries are converted to latitude and longitude the same way.</li>
+            <li>User text entry is validated.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="video"><iframe src="https://www.youtube.com/embed/ySTT77eQYI0" title="Video update, week 7" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+        <div class="card-body">
+          <span class="tag">Week 7</span>
+          <h3>Faster data</h3>
+          <p class="muted">What I accomplished during week 6:</p>
+          <ul>
+            <li>Our meeting with OSU's Botany and Communications departments went well — the app is on its way to the University catalog.</li>
+            <li>Switched from live NOAA API calls to JSON files; performance is much improved.</li>
+            <li>Updated the error-handling messages.</li>
+            <li>Added station elevation and distance for the user.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="video"><iframe src="https://www.youtube.com/embed/unYoEXBrxck" title="Video update, week 8" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+        <div class="card-body">
+          <span class="tag">Week 8</span>
+          <h3>Data sets and automation</h3>
+          <p class="muted">What I accomplished during week 7:</p>
+          <ul>
+            <li>Fixed data display issues.</li>
+            <li>Added a drop-down menu to choose between data sets.</li>
+            <li>Debugged our API call.</li>
+            <li>Wrote a Python script to automate downloading and parsing the raw data.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="video"><iframe src="https://www.youtube.com/embed/FFayuxvo0cw" title="Video update, week 9" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+        <div class="card-body">
+          <span class="tag">Week 9</span>
+          <h3>Polish and fixes</h3>
+          <p class="muted">What I accomplished during week 8:</p>
+          <ul>
+            <li>Code cleanup: comments, indentation and more.</li>
+            <li>Moved the zip-code API call to the proper place in the code.</li>
+            <li>Switched to the 30% frost probability instead of 90%, at the client's request.</li>
+            <li>Fixed a bug in the Python script that was losing frost data.</li>
+            <li>Switched to a free elevation API that doesn't require a token.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Andrew Clos</strong>
+        <p>Let's connect.</p>
+      </div>
+      <ul class="social">
+        <li><a href="mailto:aclos3@gmail.com?subject=I%20saw%20your%20website"><i class="fas fa-envelope"></i> Email</a></li>
+        <li><a href="https://www.linkedin.com/in/andrewclos"><i class="fab fa-linkedin"></i> LinkedIn</a></li>
+        <li><a href="https://github.com/aclos3/"><i class="fab fa-github"></i> GitHub</a></li>
+        <li><a href="https://www.instagram.com/aclos3/"><i class="fab fa-instagram"></i> Instagram</a></li>
+        <li><a href="https://www.facebook.com/andrew.clos.9"><i class="fab fa-facebook"></i> Facebook</a></li>
+      </ul>
+    </div>
+    <div class="container footer-bottom">© <span data-year>2026</span> Andrew Clos</div>
+  </footer>
+</body>
 </html>

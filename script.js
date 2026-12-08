@@ -1,108 +1,56 @@
 //  Author:  Andrew Clos
-//  Date:  11/20/2019
-//  Title: script.js
-//  Description: Adapted heavily for Activity 5 for us on the homepage of my final project.  Uses a GET request with Openweathermap
+//  Originally written 11/20/2019 for my CS 290 final project; updated 2026.
+//  Description: Current weather from OpenWeatherMap for a US zip code
+//               (defaults to Newport, on the Oregon Coast).
 
-document.addEventListener('DOMContentLoaded', getWx(97365));
+(function () {
+  var API_KEY = "bf08546c47c5648f711263e65706b5a9";
+  var DEFAULT_ZIP = "97365";
 
-function getWx(zipCode)
-{
-    document.getElementById("sub").addEventListener("click", function(event)
-    {
-        var zip = document.getElementById("zipCity").value;
-        //error checking to make sure the zipcode is valid.
-        if(zip.length === 5 && zip >= 0 && zip <= 99999)
-        {
-            getWx(zip);
-        }
-        else
-        {
-            alert("Invalid Zipcode!");
-        }
-        event.preventDefault();
-    });
+  var form = document.getElementById("wx-form");
+  if (!form) return;
+  var $ = function (id) { return document.getElementById(id); };
 
-    //my API key from the signup at OpenWeather
-    var myApiKey = "&APPID=bf08546c47c5648f711263e65706b5a9";
-    var zipOrCity = zipCode;
-    var newWx = new XMLHttpRequest();
-    //variable that will receive the contents of what comes back from Open Weather
-    var returnWx = "";
-    var sendForWx = "https://api.openweathermap.org/data/2.5/weather?zip=" + zipOrCity + ",us" + myApiKey; 
-    
-    //perform the asynchronous GET to OpenWeather
-    newWx.open("GET", sendForWx, true);
-    newWx.addEventListener('load', function()
-    {
-        if(newWx.status < 400 && newWx.status >= 200)
-        {
-            //parse the response
-            returnWx = JSON.parse(newWx.responseText);
-            //take the parse response, apply some unit conversions and update the document HTML
-            document.getElementById("rcvd").textContent = "Current Weather In " + returnWx.name + ":";
-            document.getElementById("legend").textContent = "(lat: " + returnWx.coord.lat + " lon: " + returnWx.coord.lon + ")";
-            document.getElementById("currTemp").textContent = ((returnWx.main.temp - 273.15) * 9/5 + 32).toFixed(1);
-            document.getElementById("highTemp").textContent = ((returnWx.main.temp_max - 273.15) * 9/5 + 32).toFixed(1);
-            document.getElementById("lowTemp").textContent = ((returnWx.main.temp_min - 273.15) * 9/5 + 32).toFixed(1);
-            document.getElementById("humid").textContent = returnWx.main.humidity;
-            document.getElementById("wind").textContent = (returnWx.wind.speed * 2.237).toFixed(1);
-            
-            //these if statements prevent "NaN" from being printed if there has been no rainfall
-            if(returnWx.rain === undefined)
-            {
-                document.getElementById("rainHr").textContent = "0";
-                document.getElementById("rain3").textContent = "0";
-            }
-            else
-            {
-                if(returnWx.rain['1h'] != null)
-                {
-                    document.getElementById("rainHr").textContent = ((returnWx.rain['1h']) / 25.4).toFixed(2);
-                }
-                else
-                {
-                    document.getElementById("rainHr").textContent = "0";
-                }
-                if(returnWx.rain['3h'] != null)
-                {
-                    document.getElementById("rain3").textContent = ((returnWx.rain['3h']) / 25.4).toFixed(2);
-                }
-                else
-                {
-                    document.getElementById("rain3").textContent = "0";
-                }
-            }
-            
-            //source cited for help with converting UTC unix timestamp to standard format: 
-            //https://stackoverflow.com/questions/847185/convert-a-unix-timestamp-to-time-in-javascript
-            var sunrise = new Date(returnWx.sys.sunrise * 1000);
-            var hrFix = sunrise.getHours() + ((sunrise.getTimezoneOffset() / 60) - (returnWx.timezone / -3600));
-            if(hrFix >= 24)
-            {
-                hrFix = hrFix - 24;
-            }
-            document.getElementById("sunrise").textContent = (hrFix + ':' + ("0" + sunrise.getMinutes()).substr(-2) + ':' + ("0" + sunrise.getSeconds()).substr(-2));
+  function toF(kelvin) { return ((kelvin - 273.15) * 9 / 5 + 32).toFixed(0) + "°"; }
+  function inches(mm) { return mm ? (mm / 25.4).toFixed(2) + " in" : "0 in"; }
+  function localTime(unix, offsetSeconds) {
+    // show sunrise/sunset in the *location's* local time, not the visitor's
+    var d = new Date((unix + offsetSeconds) * 1000);
+    return d.toLocaleTimeString([], { hour: "numeric", minute: "2-digit", timeZone: "UTC" });
+  }
 
-            var sunset = new Date(returnWx.sys.sunset * 1000);
-            hrFix = sunset.getHours() + ((sunset.getTimezoneOffset() / 60) - (returnWx.timezone / -3600));
-            if(hrFix >= 24)
-            {
-                hrFix = hrFix - 24;
-            }
-            document.getElementById("sunset").textContent = (hrFix + ':' + ("0" + sunset.getMinutes()).substr(-2) + ':' + ("0" + sunset.getSeconds()).substr(-2));
-        
-        }
-        else
-        {
-            //dugging and clearing of variables if an invalid variable was entered.
+  function load(zip) {
+    $("wx-error").hidden = true;
+    fetch("https://api.openweathermap.org/data/2.5/weather?zip=" + encodeURIComponent(zip) + ",us&appid=" + API_KEY)
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (w) {
+        $("wx-place").textContent = w.name;
+        $("wx-desc").textContent = w.weather && w.weather[0] ? w.weather[0].description : "";
+        $("wx-temp").textContent = toF(w.main.temp);
+        $("wx-high").textContent = toF(w.main.temp_max);
+        $("wx-low").textContent = toF(w.main.temp_min);
+        $("wx-humid").textContent = w.main.humidity + "%";
+        $("wx-wind").textContent = (w.wind.speed * 2.237).toFixed(0) + " mph";
+        $("wx-rain").textContent = inches(w.rain && (w.rain["1h"] || w.rain["3h"]));
+        $("wx-sunrise").textContent = localTime(w.sys.sunrise, w.timezone);
+        $("wx-sunset").textContent = localTime(w.sys.sunset, w.timezone);
+      })
+      .catch(function () {
+        $("wx-error").textContent = "Couldn't find weather for " + zip + ". Check the zip code and try again.";
+        $("wx-error").hidden = false;
+      });
+  }
 
-            //alert("An error has occurred: status not 200-300");
-            document.getElementById("zipCity").textContent = "98125";
-            zipOrCity = zipCode = "97365";
-        }
-    });
-    newWx.send();
-}
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var zip = $("wx-zip").value.trim();
+    if (/^\d{5}$/.test(zip)) {
+      load(zip);
+    } else {
+      $("wx-error").textContent = "Please enter a 5-digit US zip code.";
+      $("wx-error").hidden = false;
+    }
+  });
 
-
-
+  load(DEFAULT_ZIP);
+})();

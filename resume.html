@@ -1,41 +1,73 @@
 <!DOCTYPE html>
-<html lang = "en">
-    <head>
-        <title>Andrew Clos Welcomes You!</title>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <script defer src="fontawesome-free-5.11.2-web\js\all.js"></script>
-        <link rel="stylesheet" type="text/css" href="style.css">
-    </head>
-    <body>
-        <div class ="cont">
-            <header class="navbr">
-                    <a href="index.html"><i class="fas fa-home"></i> Home</a>
-                    <a href="resume.html" class="active1"><i class="far fa-file"></i> Resume</a>
-                    <a href="photos.html"><i class="fas fa-camera"></i> Photography</a>
-                    <a href="capstone.html"><i class="fas fa-project-diagram"></i> Capstone Project</a>
-                    <a href="ux.html"><i class="fas fa-laptop-code"></i> UX Project</a>
-                    <a href="blog.html"><i class="fas fa-blog"></i> Blog</a>
-            
-            </header>
-            <div class="bodyPage">
-                    <p class="resumeText"><i id="pdfImg" class="fas fa-file-pdf fa-2x"></i><a href = "AndrewClos_Resume_redact.pdf" download> Download a Copy</a></p>
-                    
-                    <iframe id="resFrame" src="AndrewClos_Resume_redact.pdf"></iframe>
-            </div>
-            <div class="push"></div>
-        </div>
-        
-        <footer class="footer"> 
-            <div class = "credit">Background Photo by Anchor Lee on Unsplash</div>       
-            <span>Contact Me:</span><br>
-            <a href="mailto: aclos3@gmail.com?Subject=I%20Saw%20Your%20Website" class="clink" id="firstContact"><i class="fas fa-envelope-square"></i>  Email</a>
-            <a href="https://www.linkedin.com/in/andrewclos" class="clink"><i class="fab fa-linkedin"></i>  LinkedIn</a>
-            <a href="https://www.facebook.com/andrew.clos.9" class="clink"><i class="fab fa-facebook-square"></i>  Facebook</a>
-            <a href="https://www.instagram.com/aclos3/" class="clink"><i class="fab fa-instagram"></i>  Instagram</a>
-            <a href="https://github.com/aclos3/" class="clink"><i class="fab fa-github"></i>  GitHub</a>
-        </footer>
-        <script src="script.js"></script>
-    </body>
-    
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Résumé · Andrew Clos</title>
+  <meta name="description" content="Résumé of Andrew Clos.">
+  <meta name="theme-color" content="#0e6a87">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="fontawesome-free-5.11.2-web/js/all.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Andrew <span>Clos</span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span><span></span></button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="resume.html" aria-current="page">Résumé</a>
+        <a href="photos.html">Photography</a>
+        <a href="capstone.html">Capstone</a>
+        <a href="ux.html">UX Project</a>
+        <a href="blog.html">Blog</a>
+        <a href="grandma.html">Grandma</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <div class="page-head">
+      <p class="eyebrow">Résumé</p>
+      <h1>My résumé</h1>
+      <div class="btn-row" style="margin-bottom:28px">
+        <a class="btn btn-primary" href="AndrewClos_Resume_redact.pdf" download><i class="fas fa-download"></i> Download PDF</a>
+        <a class="btn btn-ghost" href="AndrewClos_Resume_redact.pdf" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> Open in a new tab</a>
+      </div>
+    </div>
+
+    <iframe class="pdf-frame" src="AndrewClos_Resume_redact.pdf" title="Andrew Clos résumé (PDF)"></iframe>
+
+    <div class="card pdf-mobile">
+      <div class="card-body">
+        <h3><i class="far fa-file-pdf"></i> Andrew Clos — Résumé (PDF)</h3>
+        <p class="muted">Phones can't show a PDF inside a page. Use the buttons above to open it full screen or save a copy.</p>
+        <a class="btn btn-primary" href="AndrewClos_Resume_redact.pdf" target="_blank" rel="noopener">Open résumé</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Andrew Clos</strong>
+        <p>Let's connect.</p>
+      </div>
+      <ul class="social">
+        <li><a href="mailto:aclos3@gmail.com?subject=I%20saw%20your%20website"><i class="fas fa-envelope"></i> Email</a></li>
+        <li><a href="https://www.linkedin.com/in/andrewclos"><i class="fab fa-linkedin"></i> LinkedIn</a></li>
+        <li><a href="https://github.com/aclos3/"><i class="fab fa-github"></i> GitHub</a></li>
+        <li><a href="https://www.instagram.com/aclos3/"><i class="fab fa-instagram"></i> Instagram</a></li>
+        <li><a href="https://www.facebook.com/andrew.clos.9"><i class="fab fa-facebook"></i> Facebook</a></li>
+      </ul>
+    </div>
+    <div class="container footer-bottom">© <span data-year>2026</span> Andrew Clos</div>
+  </footer>
+</body>
 </html>
